@@ -1,0 +1,20 @@
+{
+  "id": 101,
+  "nombre": "Juan Pérez",
+  "correo": "juan.perez@example.com",
+  "telefono": "+51 987 654 321",
+  "direccion": {
+    "calle": "Av. Los Olivos 123",
+    "ciudad": "Lima",
+    "pais": "Perú",
+    "codigoPostal": "15001"
+  },
+  "fechaRegistro": "2025-11-26T14:30:00Z",
+  "estado": "activo",
+  "roles": ["usuario", "tester"],
+  "preferencias": {
+    "idioma": "es",
+    "notificaciones": true,
+    "tema": "oscuro"
+  }
+}
